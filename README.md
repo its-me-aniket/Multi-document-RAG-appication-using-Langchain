@@ -59,3 +59,7 @@ This project implements a Retrieval-Augmented Generation (RAG) chatbot using Lan
 ```bash
 streamlit run app.py
 ```
+
+## Screenshot
+
+![Screenshot](Screenshot.png)
